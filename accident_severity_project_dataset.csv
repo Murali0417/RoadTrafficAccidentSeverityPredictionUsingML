@@ -1,0 +1,501 @@
+vehicle_type,driver_age_band,sex_of_driver,speed_limit,road_type,weather_conditions,light_conditions,time,number_of_vehicles,number_of_casualties,road_surface_conditions,collision_severity
+Car,18-25,Female,30,Single carriageway,Rain,Daylight,21:47,5,1,Frost,Slight
+Car,18-25,Male,30,Roundabout,Fine,Daylight,22:41,5,6,Wet,Serious
+Van,36-50,Male,30,Roundabout,Snow,Darkness,08:09,2,5,Dry,Slight
+Truck,18-25,Female,40,Roundabout,Fog,Daylight,23:29,5,1,Frost,Slight
+Van,36-50,Female,60,Single carriageway,Fine,Daylight,21:14,3,1,Wet,Slight
+Truck,36-50,Female,70,Dual carriageway,Rain,Darkness,11:13,3,1,Wet,Fatal
+Motorcycle,26-35,Female,50,Dual carriageway,Rain,Darkness,01:14,1,5,Frost,Serious
+Car,26-35,Female,30,Roundabout,Snow,Darkness,20:29,2,4,Wet,Slight
+Van,65+,Female,70,Roundabout,Snow,Darkness,11:14,2,8,Frost,Slight
+Car,18-25,Male,70,Single carriageway,Snow,Daylight,12:24,5,7,Snow,Fatal
+Car,18-25,Female,70,Dual carriageway,Fine,Darkness,13:10,4,0,Snow,Fatal
+Motorcycle,65+,Male,70,Dual carriageway,Rain,Daylight,11:48,2,8,Dry,Fatal
+Bus,51-65,Male,20,Dual carriageway,Fog,Daylight,01:15,5,1,Dry,Fatal
+Truck,18-25,Male,30,Roundabout,Snow,Daylight,08:33,5,6,Wet,Fatal
+Motorcycle,36-50,Female,70,Roundabout,Fog,Darkness,16:28,1,3,Wet,Slight
+Bus,18-25,Male,60,Single carriageway,Fine,Daylight,22:40,1,3,Dry,Slight
+Bus,18-25,Male,40,Roundabout,Snow,Daylight,17:08,5,7,Wet,Serious
+Truck,26-35,Male,20,Roundabout,Snow,Darkness,13:26,4,0,Dry,Slight
+Truck,36-50,Male,30,Single carriageway,Rain,Darkness,04:27,2,4,Frost,Slight
+Car,51-65,Male,20,Roundabout,Fine,Daylight,07:10,4,7,Frost,Slight
+Truck,18-25,Male,50,Single carriageway,Snow,Darkness,14:18,4,8,Frost,Slight
+Motorcycle,36-50,Male,20,Roundabout,Fine,Darkness,01:03,5,7,Wet,Slight
+Van,18-25,Male,20,Roundabout,Fine,Daylight,12:07,5,3,Dry,Fatal
+Car,51-65,Female,40,Single carriageway,Fog,Daylight,08:25,2,4,Frost,Serious
+Car,18-25,Female,60,Roundabout,Fine,Daylight,17:13,5,4,Wet,Serious
+Car,26-35,Female,40,Single carriageway,Snow,Darkness,19:51,5,0,Snow,Fatal
+Car,26-35,Female,20,Single carriageway,Rain,Darkness,09:38,2,5,Wet,Fatal
+Bus,65+,Female,40,Single carriageway,Fine,Darkness,08:02,1,5,Wet,Fatal
+Bus,26-35,Female,60,Roundabout,Snow,Daylight,03:04,2,8,Dry,Serious
+Van,65+,Male,50,Single carriageway,Fine,Darkness,11:57,1,5,Wet,Fatal
+Motorcycle,18-25,Female,60,Dual carriageway,Rain,Daylight,05:51,2,6,Dry,Slight
+Bus,51-65,Male,40,Single carriageway,Fine,Darkness,01:54,4,3,Wet,Serious
+Bus,36-50,Male,30,Single carriageway,Rain,Darkness,10:17,1,4,Snow,Fatal
+Van,51-65,Female,20,Single carriageway,Fog,Daylight,18:16,1,1,Frost,Serious
+Bus,51-65,Male,50,Roundabout,Rain,Darkness,01:45,4,0,Wet,Serious
+Truck,18-25,Female,60,Dual carriageway,Fine,Darkness,16:19,4,5,Frost,Fatal
+Bus,65+,Male,30,Dual carriageway,Snow,Daylight,19:36,3,6,Dry,Serious
+Bus,26-35,Female,60,Roundabout,Fog,Darkness,14:28,2,8,Frost,Fatal
+Motorcycle,18-25,Female,60,Roundabout,Fog,Daylight,07:43,3,3,Wet,Slight
+Car,18-25,Male,50,Roundabout,Fine,Darkness,13:56,5,3,Frost,Serious
+Truck,26-35,Male,70,Roundabout,Fine,Daylight,13:14,2,8,Frost,Slight
+Van,26-35,Male,50,Single carriageway,Snow,Darkness,14:39,5,6,Frost,Slight
+Truck,51-65,Female,30,Roundabout,Fog,Darkness,20:15,3,7,Dry,Fatal
+Bus,26-35,Female,40,Dual carriageway,Fine,Daylight,04:14,4,2,Wet,Slight
+Truck,51-65,Female,60,Dual carriageway,Snow,Daylight,06:53,4,6,Dry,Fatal
+Truck,51-65,Male,40,Dual carriageway,Snow,Darkness,17:47,5,3,Frost,Slight
+Bus,51-65,Female,20,Dual carriageway,Fog,Darkness,23:10,4,2,Dry,Serious
+Van,65+,Male,20,Roundabout,Snow,Daylight,14:11,1,4,Frost,Serious
+Motorcycle,51-65,Female,40,Dual carriageway,Fog,Darkness,08:53,1,7,Dry,Fatal
+Van,18-25,Female,30,Roundabout,Fine,Daylight,00:15,2,0,Wet,Slight
+Motorcycle,51-65,Male,60,Single carriageway,Snow,Darkness,11:10,5,1,Wet,Serious
+Car,65+,Male,40,Roundabout,Snow,Darkness,22:12,1,3,Dry,Fatal
+Bus,65+,Male,60,Single carriageway,Fog,Darkness,21:23,1,8,Snow,Slight
+Truck,51-65,Male,50,Dual carriageway,Snow,Daylight,13:11,5,4,Frost,Serious
+Truck,65+,Female,40,Single carriageway,Fine,Darkness,14:15,4,6,Snow,Slight
+Truck,36-50,Male,50,Single carriageway,Fog,Darkness,10:17,5,4,Dry,Fatal
+Motorcycle,18-25,Male,70,Dual carriageway,Snow,Daylight,22:30,4,7,Dry,Slight
+Bus,26-35,Female,70,Single carriageway,Fog,Darkness,15:35,5,5,Frost,Fatal
+Van,36-50,Female,70,Dual carriageway,Fog,Darkness,08:14,1,3,Snow,Slight
+Van,26-35,Male,30,Roundabout,Snow,Darkness,23:37,5,4,Dry,Slight
+Bus,26-35,Female,30,Dual carriageway,Fine,Daylight,08:02,1,8,Snow,Fatal
+Motorcycle,51-65,Male,20,Roundabout,Fog,Darkness,15:28,3,2,Dry,Serious
+Truck,18-25,Male,50,Dual carriageway,Fine,Daylight,04:09,5,4,Dry,Slight
+Car,65+,Female,60,Roundabout,Rain,Darkness,14:58,4,4,Frost,Serious
+Van,65+,Male,60,Roundabout,Fine,Daylight,20:13,3,1,Wet,Slight
+Motorcycle,65+,Male,30,Single carriageway,Snow,Darkness,22:38,4,4,Dry,Slight
+Bus,36-50,Female,20,Roundabout,Rain,Darkness,20:37,2,6,Dry,Fatal
+Motorcycle,26-35,Female,30,Single carriageway,Fine,Daylight,09:38,5,4,Frost,Slight
+Truck,36-50,Female,40,Roundabout,Snow,Darkness,02:38,1,6,Snow,Fatal
+Bus,18-25,Male,30,Roundabout,Fine,Darkness,18:02,2,7,Frost,Serious
+Motorcycle,65+,Female,70,Dual carriageway,Fine,Darkness,11:26,3,5,Dry,Slight
+Bus,51-65,Female,40,Roundabout,Snow,Daylight,14:05,3,4,Snow,Slight
+Truck,65+,Male,70,Roundabout,Snow,Darkness,01:12,5,5,Frost,Fatal
+Truck,18-25,Male,40,Roundabout,Rain,Darkness,14:56,4,1,Dry,Fatal
+Van,26-35,Male,40,Roundabout,Fine,Darkness,02:14,1,7,Dry,Fatal
+Motorcycle,51-65,Female,60,Roundabout,Fog,Darkness,15:30,2,7,Wet,Serious
+Motorcycle,65+,Male,20,Dual carriageway,Snow,Darkness,16:17,1,4,Snow,Fatal
+Van,51-65,Male,50,Roundabout,Snow,Darkness,10:35,5,6,Frost,Serious
+Motorcycle,26-35,Female,30,Dual carriageway,Fine,Darkness,23:30,4,6,Wet,Serious
+Car,26-35,Female,20,Dual carriageway,Fine,Darkness,00:46,2,6,Wet,Slight
+Truck,36-50,Female,60,Roundabout,Snow,Daylight,10:54,5,6,Snow,Fatal
+Truck,65+,Male,60,Single carriageway,Rain,Darkness,07:47,1,6,Dry,Fatal
+Car,51-65,Male,70,Dual carriageway,Fine,Daylight,10:50,1,4,Snow,Serious
+Truck,26-35,Male,60,Dual carriageway,Rain,Daylight,05:05,5,6,Wet,Serious
+Van,26-35,Male,50,Roundabout,Fog,Darkness,08:42,1,7,Snow,Fatal
+Van,26-35,Male,50,Dual carriageway,Fog,Darkness,22:16,4,4,Wet,Serious
+Truck,18-25,Male,50,Roundabout,Fog,Darkness,22:18,1,6,Snow,Slight
+Van,18-25,Female,40,Single carriageway,Fog,Daylight,20:12,5,4,Wet,Fatal
+Car,18-25,Female,50,Single carriageway,Fog,Daylight,02:58,3,5,Frost,Slight
+Motorcycle,26-35,Female,60,Roundabout,Fog,Daylight,08:58,4,4,Snow,Slight
+Truck,18-25,Male,30,Roundabout,Snow,Darkness,02:50,4,0,Snow,Fatal
+Car,51-65,Female,70,Roundabout,Fog,Darkness,20:23,1,3,Frost,Slight
+Van,65+,Female,60,Single carriageway,Fine,Darkness,22:19,4,1,Wet,Slight
+Car,36-50,Female,20,Single carriageway,Rain,Daylight,12:29,3,8,Frost,Fatal
+Motorcycle,51-65,Male,50,Roundabout,Snow,Darkness,01:44,3,3,Frost,Serious
+Motorcycle,36-50,Male,70,Dual carriageway,Fog,Daylight,12:17,2,1,Frost,Slight
+Motorcycle,65+,Male,20,Dual carriageway,Rain,Daylight,18:13,1,8,Wet,Fatal
+Motorcycle,26-35,Female,30,Roundabout,Fine,Darkness,04:08,5,4,Wet,Slight
+Car,26-35,Male,40,Single carriageway,Fog,Daylight,05:16,1,2,Frost,Fatal
+Car,18-25,Female,50,Dual carriageway,Fine,Darkness,16:14,5,0,Snow,Serious
+Car,18-25,Female,50,Dual carriageway,Fine,Darkness,22:58,4,1,Dry,Serious
+Van,26-35,Male,30,Dual carriageway,Fog,Darkness,19:33,3,7,Frost,Slight
+Car,65+,Male,50,Dual carriageway,Rain,Darkness,10:52,4,6,Frost,Fatal
+Car,36-50,Female,40,Roundabout,Fog,Darkness,04:43,4,1,Dry,Slight
+Car,51-65,Male,70,Roundabout,Fog,Daylight,17:03,5,8,Snow,Fatal
+Car,51-65,Female,70,Dual carriageway,Fine,Darkness,19:19,3,1,Wet,Slight
+Truck,26-35,Male,40,Roundabout,Fog,Daylight,08:36,2,6,Dry,Fatal
+Bus,18-25,Male,40,Roundabout,Fog,Darkness,11:00,2,2,Frost,Slight
+Motorcycle,18-25,Male,70,Roundabout,Rain,Darkness,13:29,3,2,Snow,Serious
+Bus,65+,Male,20,Single carriageway,Rain,Daylight,21:05,3,7,Frost,Serious
+Van,51-65,Female,40,Single carriageway,Fine,Darkness,13:07,3,7,Snow,Slight
+Motorcycle,51-65,Male,20,Single carriageway,Fog,Daylight,04:48,3,4,Snow,Slight
+Car,51-65,Female,30,Single carriageway,Snow,Daylight,16:35,3,1,Frost,Fatal
+Car,51-65,Male,50,Single carriageway,Fog,Darkness,18:25,4,4,Dry,Serious
+Car,36-50,Male,60,Dual carriageway,Fog,Daylight,13:54,1,3,Frost,Fatal
+Truck,65+,Male,50,Dual carriageway,Fog,Daylight,10:49,2,1,Dry,Fatal
+Van,26-35,Female,40,Roundabout,Rain,Daylight,03:09,3,3,Wet,Fatal
+Motorcycle,18-25,Male,70,Dual carriageway,Snow,Darkness,21:59,5,5,Snow,Slight
+Truck,18-25,Female,50,Roundabout,Fog,Darkness,18:03,3,8,Dry,Serious
+Truck,51-65,Male,20,Dual carriageway,Fog,Daylight,20:55,1,8,Frost,Serious
+Van,65+,Male,50,Roundabout,Rain,Darkness,19:30,5,2,Dry,Serious
+Car,36-50,Male,60,Roundabout,Rain,Daylight,07:45,4,7,Wet,Serious
+Bus,36-50,Female,50,Dual carriageway,Fine,Darkness,02:21,1,8,Frost,Serious
+Bus,65+,Male,40,Single carriageway,Rain,Darkness,09:41,4,2,Dry,Serious
+Van,51-65,Female,30,Roundabout,Fine,Darkness,16:23,1,5,Snow,Slight
+Motorcycle,36-50,Female,30,Single carriageway,Rain,Daylight,02:18,1,8,Dry,Fatal
+Bus,65+,Male,60,Dual carriageway,Rain,Daylight,05:53,5,2,Frost,Slight
+Truck,36-50,Male,50,Roundabout,Fog,Darkness,07:34,2,4,Frost,Slight
+Bus,65+,Female,50,Dual carriageway,Snow,Darkness,05:52,2,2,Snow,Slight
+Truck,36-50,Male,70,Roundabout,Fine,Darkness,02:48,2,4,Frost,Fatal
+Motorcycle,51-65,Male,30,Dual carriageway,Fog,Daylight,13:03,4,8,Snow,Slight
+Truck,18-25,Female,30,Single carriageway,Fog,Daylight,22:41,3,2,Wet,Slight
+Bus,51-65,Male,70,Dual carriageway,Snow,Daylight,02:01,3,3,Wet,Fatal
+Van,65+,Female,20,Dual carriageway,Rain,Darkness,03:03,2,6,Frost,Slight
+Car,51-65,Male,70,Roundabout,Rain,Daylight,09:27,1,5,Wet,Fatal
+Truck,26-35,Male,60,Dual carriageway,Fine,Daylight,12:55,4,0,Frost,Serious
+Bus,18-25,Female,20,Dual carriageway,Rain,Daylight,18:47,3,2,Dry,Serious
+Van,36-50,Male,70,Dual carriageway,Snow,Daylight,04:04,4,0,Snow,Slight
+Car,26-35,Male,40,Dual carriageway,Snow,Darkness,08:02,2,4,Snow,Slight
+Bus,36-50,Male,40,Dual carriageway,Snow,Darkness,12:21,2,7,Frost,Serious
+Van,36-50,Male,70,Dual carriageway,Fine,Darkness,19:52,2,8,Snow,Serious
+Car,18-25,Female,70,Dual carriageway,Fog,Darkness,19:45,4,2,Frost,Serious
+Truck,18-25,Female,60,Dual carriageway,Fog,Daylight,02:42,4,5,Wet,Slight
+Motorcycle,65+,Female,20,Single carriageway,Fine,Daylight,20:23,3,6,Dry,Fatal
+Motorcycle,51-65,Female,40,Dual carriageway,Fine,Daylight,16:23,4,5,Snow,Slight
+Car,18-25,Male,50,Roundabout,Snow,Daylight,08:49,3,7,Wet,Fatal
+Bus,51-65,Male,20,Single carriageway,Fine,Darkness,05:57,4,1,Snow,Fatal
+Bus,18-25,Female,40,Single carriageway,Rain,Darkness,16:14,1,3,Wet,Slight
+Truck,18-25,Female,60,Roundabout,Fog,Darkness,17:08,5,1,Dry,Serious
+Truck,51-65,Female,50,Roundabout,Fine,Daylight,10:41,1,7,Frost,Fatal
+Van,36-50,Male,60,Roundabout,Rain,Daylight,13:32,1,1,Wet,Serious
+Motorcycle,26-35,Female,70,Single carriageway,Fog,Darkness,02:16,2,8,Snow,Slight
+Bus,65+,Male,60,Roundabout,Rain,Daylight,05:42,5,5,Dry,Slight
+Car,18-25,Female,70,Single carriageway,Snow,Daylight,15:56,5,4,Snow,Serious
+Motorcycle,51-65,Female,50,Single carriageway,Fine,Daylight,14:26,4,7,Wet,Serious
+Van,26-35,Female,70,Dual carriageway,Fog,Darkness,04:48,3,8,Dry,Serious
+Motorcycle,51-65,Male,40,Dual carriageway,Rain,Daylight,03:03,3,6,Frost,Slight
+Motorcycle,36-50,Female,30,Single carriageway,Snow,Darkness,15:56,3,7,Dry,Slight
+Truck,65+,Female,30,Single carriageway,Fog,Daylight,01:18,4,7,Snow,Fatal
+Car,18-25,Female,30,Dual carriageway,Fog,Darkness,11:02,4,0,Wet,Serious
+Van,36-50,Male,50,Roundabout,Snow,Darkness,19:43,5,1,Wet,Slight
+Truck,36-50,Female,60,Dual carriageway,Rain,Daylight,19:32,4,8,Dry,Slight
+Car,26-35,Female,50,Roundabout,Snow,Daylight,19:57,5,2,Snow,Fatal
+Bus,26-35,Female,60,Roundabout,Fog,Darkness,16:53,5,8,Frost,Fatal
+Van,36-50,Female,20,Dual carriageway,Fog,Daylight,13:37,3,0,Frost,Serious
+Van,65+,Male,70,Single carriageway,Snow,Daylight,16:40,5,6,Wet,Fatal
+Motorcycle,18-25,Male,30,Single carriageway,Snow,Darkness,13:09,4,3,Frost,Fatal
+Van,51-65,Male,70,Single carriageway,Rain,Darkness,21:30,5,6,Snow,Slight
+Truck,65+,Female,60,Dual carriageway,Fog,Darkness,06:15,3,8,Snow,Slight
+Bus,36-50,Male,70,Roundabout,Snow,Darkness,15:22,5,4,Snow,Slight
+Van,65+,Female,50,Dual carriageway,Rain,Darkness,01:18,1,5,Frost,Fatal
+Bus,51-65,Male,30,Roundabout,Fog,Darkness,04:06,5,3,Wet,Slight
+Van,26-35,Male,20,Single carriageway,Snow,Darkness,22:30,1,2,Dry,Fatal
+Motorcycle,51-65,Female,50,Roundabout,Rain,Darkness,10:18,1,1,Wet,Fatal
+Car,26-35,Female,30,Single carriageway,Snow,Darkness,05:59,3,0,Dry,Serious
+Van,65+,Male,40,Dual carriageway,Snow,Darkness,04:54,5,7,Snow,Slight
+Car,36-50,Male,70,Dual carriageway,Fog,Daylight,00:47,3,4,Wet,Slight
+Van,51-65,Female,60,Dual carriageway,Fine,Darkness,21:06,2,2,Frost,Serious
+Motorcycle,18-25,Female,50,Single carriageway,Snow,Darkness,10:19,5,0,Snow,Fatal
+Bus,26-35,Male,70,Single carriageway,Snow,Darkness,05:25,5,4,Dry,Fatal
+Bus,36-50,Male,30,Single carriageway,Snow,Daylight,14:47,5,5,Frost,Fatal
+Van,51-65,Male,30,Roundabout,Fine,Darkness,16:45,3,1,Dry,Slight
+Van,65+,Male,60,Roundabout,Rain,Daylight,10:54,5,7,Dry,Fatal
+Motorcycle,65+,Female,20,Roundabout,Snow,Daylight,14:08,5,6,Frost,Fatal
+Car,65+,Female,70,Dual carriageway,Fine,Darkness,08:52,1,3,Dry,Slight
+Truck,36-50,Male,60,Single carriageway,Fine,Darkness,01:18,4,2,Wet,Fatal
+Truck,36-50,Female,50,Dual carriageway,Snow,Daylight,21:42,5,2,Snow,Slight
+Motorcycle,65+,Female,60,Single carriageway,Rain,Daylight,00:19,4,8,Frost,Fatal
+Truck,26-35,Male,50,Dual carriageway,Rain,Darkness,06:59,1,0,Frost,Fatal
+Car,26-35,Male,20,Single carriageway,Fine,Darkness,19:43,1,3,Dry,Serious
+Truck,26-35,Male,20,Single carriageway,Fog,Daylight,23:36,3,5,Wet,Serious
+Motorcycle,65+,Male,50,Dual carriageway,Fog,Daylight,17:37,2,6,Frost,Slight
+Bus,51-65,Female,70,Dual carriageway,Snow,Daylight,09:24,2,8,Frost,Slight
+Motorcycle,36-50,Male,50,Single carriageway,Snow,Darkness,17:33,2,6,Wet,Serious
+Motorcycle,36-50,Male,50,Dual carriageway,Fine,Daylight,01:17,4,0,Dry,Slight
+Van,65+,Male,50,Single carriageway,Fog,Darkness,00:13,2,1,Frost,Slight
+Van,26-35,Female,30,Roundabout,Fog,Darkness,12:29,5,5,Snow,Serious
+Bus,65+,Female,50,Single carriageway,Snow,Darkness,06:23,3,6,Dry,Fatal
+Motorcycle,26-35,Male,40,Roundabout,Snow,Darkness,04:12,3,3,Frost,Fatal
+Motorcycle,51-65,Female,40,Dual carriageway,Snow,Darkness,05:46,3,2,Wet,Fatal
+Van,51-65,Male,60,Roundabout,Fine,Daylight,02:52,1,0,Frost,Slight
+Motorcycle,18-25,Male,20,Single carriageway,Snow,Darkness,01:39,5,7,Frost,Slight
+Car,65+,Female,20,Single carriageway,Fog,Darkness,00:32,4,2,Dry,Slight
+Van,26-35,Male,30,Roundabout,Fog,Darkness,08:50,4,1,Snow,Serious
+Truck,65+,Male,70,Single carriageway,Fog,Daylight,20:54,1,1,Frost,Serious
+Truck,65+,Female,20,Roundabout,Fine,Daylight,02:31,4,5,Dry,Fatal
+Car,26-35,Male,70,Roundabout,Snow,Darkness,01:59,1,4,Dry,Slight
+Bus,18-25,Male,60,Single carriageway,Snow,Daylight,09:10,5,3,Frost,Fatal
+Van,36-50,Female,70,Single carriageway,Fine,Darkness,01:06,4,3,Dry,Serious
+Van,65+,Female,40,Single carriageway,Fog,Darkness,15:14,3,8,Frost,Serious
+Motorcycle,65+,Female,20,Roundabout,Fog,Daylight,22:04,1,4,Wet,Serious
+Motorcycle,51-65,Female,40,Single carriageway,Fine,Daylight,09:28,3,4,Dry,Slight
+Car,26-35,Female,50,Roundabout,Snow,Daylight,00:05,3,8,Dry,Fatal
+Van,36-50,Female,20,Dual carriageway,Snow,Darkness,02:46,5,3,Wet,Fatal
+Truck,26-35,Male,40,Dual carriageway,Fog,Darkness,04:04,2,6,Snow,Serious
+Bus,51-65,Male,40,Dual carriageway,Rain,Darkness,19:39,2,7,Dry,Slight
+Bus,18-25,Female,40,Roundabout,Snow,Darkness,14:21,4,2,Snow,Serious
+Van,26-35,Female,40,Single carriageway,Snow,Darkness,09:47,4,3,Snow,Serious
+Bus,51-65,Female,20,Roundabout,Rain,Daylight,21:49,5,0,Frost,Fatal
+Motorcycle,51-65,Female,70,Single carriageway,Snow,Darkness,04:40,3,3,Snow,Fatal
+Motorcycle,51-65,Female,20,Dual carriageway,Snow,Darkness,17:32,4,8,Dry,Serious
+Van,65+,Male,20,Single carriageway,Fog,Daylight,20:39,1,6,Snow,Serious
+Car,18-25,Male,40,Single carriageway,Rain,Darkness,11:25,4,8,Wet,Serious
+Car,51-65,Male,40,Dual carriageway,Fine,Daylight,23:09,3,4,Snow,Serious
+Motorcycle,65+,Female,40,Dual carriageway,Fine,Darkness,23:44,4,5,Dry,Serious
+Car,18-25,Male,40,Roundabout,Fine,Daylight,23:15,5,2,Wet,Serious
+Van,51-65,Female,30,Dual carriageway,Rain,Daylight,20:42,4,6,Dry,Fatal
+Van,26-35,Female,60,Dual carriageway,Snow,Daylight,22:13,2,4,Dry,Fatal
+Car,65+,Male,40,Dual carriageway,Rain,Darkness,03:16,4,8,Snow,Fatal
+Truck,65+,Female,60,Single carriageway,Fog,Darkness,14:39,2,4,Dry,Fatal
+Motorcycle,36-50,Male,30,Dual carriageway,Fine,Daylight,11:44,2,8,Frost,Serious
+Van,26-35,Female,50,Single carriageway,Snow,Daylight,17:10,4,4,Wet,Slight
+Bus,51-65,Male,40,Single carriageway,Snow,Daylight,06:52,4,8,Frost,Serious
+Truck,51-65,Female,50,Single carriageway,Fine,Daylight,07:18,1,4,Wet,Fatal
+Bus,26-35,Female,60,Roundabout,Snow,Daylight,18:07,3,8,Snow,Fatal
+Car,51-65,Male,50,Single carriageway,Rain,Darkness,01:28,3,5,Dry,Serious
+Car,26-35,Male,70,Roundabout,Fog,Darkness,05:39,2,3,Wet,Slight
+Van,36-50,Female,60,Roundabout,Rain,Darkness,22:18,3,4,Dry,Slight
+Truck,18-25,Female,70,Single carriageway,Rain,Daylight,04:45,3,3,Frost,Serious
+Motorcycle,65+,Female,70,Dual carriageway,Snow,Darkness,02:40,1,6,Snow,Fatal
+Bus,51-65,Female,40,Roundabout,Fine,Daylight,23:29,3,1,Frost,Slight
+Truck,26-35,Female,40,Dual carriageway,Fog,Darkness,17:36,2,7,Snow,Fatal
+Car,18-25,Male,70,Dual carriageway,Fine,Daylight,05:28,4,0,Frost,Slight
+Motorcycle,36-50,Male,40,Single carriageway,Fog,Darkness,02:23,2,0,Frost,Fatal
+Bus,26-35,Female,70,Single carriageway,Fine,Daylight,06:30,1,2,Wet,Fatal
+Truck,18-25,Male,70,Dual carriageway,Fine,Darkness,22:08,4,1,Wet,Serious
+Car,18-25,Male,40,Dual carriageway,Fog,Daylight,12:49,2,2,Dry,Fatal
+Van,18-25,Male,50,Dual carriageway,Rain,Daylight,13:39,4,3,Dry,Slight
+Motorcycle,18-25,Female,40,Dual carriageway,Fog,Daylight,07:17,1,3,Snow,Fatal
+Car,36-50,Male,60,Roundabout,Rain,Darkness,09:41,1,3,Frost,Serious
+Car,26-35,Female,70,Roundabout,Fine,Daylight,11:59,3,2,Frost,Fatal
+Truck,36-50,Male,50,Single carriageway,Fine,Daylight,00:16,2,0,Dry,Serious
+Van,36-50,Female,50,Roundabout,Snow,Daylight,20:34,5,2,Snow,Slight
+Bus,18-25,Male,30,Roundabout,Fog,Darkness,18:40,1,4,Frost,Fatal
+Motorcycle,18-25,Male,20,Dual carriageway,Fine,Darkness,19:38,1,4,Wet,Slight
+Car,26-35,Male,30,Dual carriageway,Fog,Darkness,05:23,2,4,Dry,Slight
+Bus,51-65,Female,60,Single carriageway,Fog,Daylight,15:29,5,5,Dry,Serious
+Van,26-35,Female,30,Dual carriageway,Fine,Daylight,07:47,5,0,Dry,Slight
+Motorcycle,18-25,Female,40,Dual carriageway,Rain,Daylight,01:35,4,3,Snow,Slight
+Truck,36-50,Female,20,Roundabout,Fog,Daylight,16:43,1,2,Wet,Fatal
+Car,51-65,Male,50,Dual carriageway,Fog,Darkness,02:35,4,0,Snow,Slight
+Bus,65+,Female,70,Roundabout,Rain,Darkness,11:37,4,3,Wet,Slight
+Car,51-65,Male,30,Roundabout,Fog,Daylight,10:00,4,4,Dry,Slight
+Van,26-35,Female,50,Single carriageway,Rain,Darkness,02:02,2,8,Frost,Fatal
+Bus,51-65,Male,60,Single carriageway,Rain,Darkness,02:37,5,0,Frost,Fatal
+Motorcycle,26-35,Female,40,Dual carriageway,Snow,Darkness,10:28,3,3,Dry,Slight
+Motorcycle,65+,Male,30,Single carriageway,Rain,Darkness,14:20,4,1,Snow,Slight
+Truck,36-50,Female,40,Single carriageway,Fine,Daylight,21:19,5,0,Wet,Serious
+Motorcycle,18-25,Male,40,Dual carriageway,Fine,Darkness,08:52,2,0,Frost,Serious
+Van,65+,Male,20,Dual carriageway,Fine,Daylight,03:00,1,3,Wet,Slight
+Truck,36-50,Male,60,Roundabout,Fog,Daylight,00:04,2,7,Wet,Slight
+Bus,18-25,Male,50,Single carriageway,Rain,Darkness,23:25,4,0,Frost,Fatal
+Truck,26-35,Female,30,Single carriageway,Fog,Darkness,14:56,2,0,Wet,Fatal
+Bus,51-65,Female,60,Dual carriageway,Fine,Daylight,08:24,2,6,Wet,Fatal
+Van,26-35,Male,50,Roundabout,Fog,Darkness,17:50,4,5,Snow,Serious
+Bus,26-35,Male,40,Roundabout,Rain,Daylight,08:03,4,8,Snow,Fatal
+Motorcycle,26-35,Male,30,Roundabout,Rain,Darkness,17:52,1,3,Frost,Serious
+Motorcycle,26-35,Male,60,Dual carriageway,Fog,Daylight,22:44,3,2,Wet,Serious
+Van,36-50,Male,50,Single carriageway,Fine,Daylight,07:38,2,0,Frost,Slight
+Bus,65+,Male,30,Dual carriageway,Rain,Darkness,01:01,2,2,Dry,Fatal
+Bus,18-25,Female,70,Roundabout,Snow,Daylight,10:19,3,2,Wet,Fatal
+Truck,51-65,Female,30,Roundabout,Fog,Daylight,21:37,2,6,Snow,Fatal
+Bus,26-35,Male,70,Single carriageway,Snow,Daylight,05:38,3,3,Dry,Serious
+Motorcycle,36-50,Male,30,Dual carriageway,Fog,Daylight,20:56,1,5,Frost,Slight
+Bus,26-35,Male,70,Single carriageway,Fog,Darkness,03:46,1,0,Frost,Serious
+Truck,26-35,Female,50,Dual carriageway,Fog,Darkness,03:53,4,3,Wet,Serious
+Car,18-25,Female,20,Dual carriageway,Fog,Daylight,02:21,2,6,Wet,Fatal
+Car,65+,Male,40,Roundabout,Snow,Daylight,13:41,2,6,Wet,Slight
+Car,36-50,Male,30,Dual carriageway,Fog,Darkness,09:15,1,0,Frost,Fatal
+Van,51-65,Male,20,Dual carriageway,Fine,Darkness,02:18,5,7,Wet,Slight
+Car,26-35,Male,70,Dual carriageway,Fine,Darkness,03:19,4,7,Frost,Fatal
+Bus,18-25,Female,30,Dual carriageway,Snow,Darkness,05:28,1,4,Frost,Serious
+Bus,26-35,Female,60,Single carriageway,Rain,Daylight,02:42,3,8,Frost,Fatal
+Motorcycle,65+,Male,50,Roundabout,Snow,Darkness,18:56,2,7,Snow,Slight
+Truck,18-25,Male,20,Dual carriageway,Rain,Daylight,06:51,2,2,Dry,Serious
+Car,51-65,Male,70,Single carriageway,Fog,Darkness,23:58,1,1,Frost,Fatal
+Truck,65+,Female,40,Roundabout,Snow,Daylight,22:39,5,8,Frost,Slight
+Truck,26-35,Male,60,Roundabout,Fine,Daylight,18:49,1,4,Snow,Serious
+Bus,51-65,Female,60,Roundabout,Snow,Daylight,05:17,4,2,Frost,Slight
+Truck,36-50,Male,20,Roundabout,Snow,Darkness,11:01,3,4,Snow,Serious
+Truck,18-25,Male,30,Dual carriageway,Snow,Darkness,08:46,4,1,Wet,Serious
+Motorcycle,51-65,Female,60,Dual carriageway,Fine,Daylight,02:19,5,6,Wet,Fatal
+Van,18-25,Male,30,Single carriageway,Fine,Daylight,01:29,1,5,Wet,Serious
+Bus,51-65,Female,70,Single carriageway,Fine,Daylight,11:31,5,7,Wet,Serious
+Van,65+,Female,40,Single carriageway,Fog,Daylight,09:01,4,0,Wet,Fatal
+Motorcycle,26-35,Male,70,Single carriageway,Fog,Darkness,16:01,1,7,Wet,Fatal
+Motorcycle,65+,Male,30,Dual carriageway,Fog,Darkness,13:57,4,5,Frost,Serious
+Motorcycle,51-65,Female,70,Roundabout,Snow,Daylight,00:32,3,8,Snow,Serious
+Car,51-65,Male,40,Dual carriageway,Fog,Darkness,08:41,3,3,Wet,Fatal
+Motorcycle,18-25,Female,70,Dual carriageway,Rain,Daylight,20:31,3,4,Frost,Serious
+Truck,18-25,Male,40,Roundabout,Rain,Darkness,21:22,5,4,Wet,Fatal
+Van,26-35,Female,20,Dual carriageway,Rain,Darkness,23:51,5,2,Snow,Fatal
+Car,26-35,Female,30,Roundabout,Fog,Darkness,10:23,3,4,Frost,Slight
+Truck,18-25,Male,50,Single carriageway,Fine,Darkness,16:19,4,0,Wet,Slight
+Motorcycle,36-50,Female,60,Dual carriageway,Rain,Darkness,22:11,1,7,Snow,Fatal
+Motorcycle,36-50,Male,20,Dual carriageway,Fog,Daylight,05:36,2,7,Dry,Slight
+Van,51-65,Female,50,Dual carriageway,Snow,Darkness,00:02,5,3,Snow,Slight
+Bus,65+,Male,20,Roundabout,Fine,Daylight,07:44,3,4,Wet,Slight
+Truck,65+,Female,30,Single carriageway,Fine,Darkness,09:29,5,8,Snow,Serious
+Motorcycle,36-50,Female,40,Single carriageway,Rain,Darkness,00:14,2,2,Wet,Fatal
+Car,65+,Male,20,Dual carriageway,Fine,Darkness,20:16,5,0,Dry,Fatal
+Car,18-25,Male,70,Single carriageway,Snow,Darkness,12:07,5,4,Frost,Fatal
+Motorcycle,26-35,Male,40,Dual carriageway,Fine,Darkness,19:38,2,6,Dry,Fatal
+Van,18-25,Female,20,Single carriageway,Snow,Daylight,19:12,3,8,Wet,Serious
+Truck,36-50,Male,20,Roundabout,Snow,Daylight,22:59,4,5,Wet,Slight
+Car,18-25,Male,60,Roundabout,Snow,Daylight,02:49,5,1,Dry,Serious
+Motorcycle,51-65,Female,40,Dual carriageway,Fine,Daylight,05:55,1,4,Snow,Fatal
+Bus,51-65,Male,20,Single carriageway,Fine,Daylight,21:41,2,5,Snow,Serious
+Van,36-50,Male,40,Dual carriageway,Rain,Daylight,12:25,4,4,Frost,Fatal
+Truck,51-65,Male,20,Single carriageway,Fine,Daylight,03:26,5,7,Frost,Slight
+Van,51-65,Female,60,Single carriageway,Rain,Darkness,15:07,4,7,Dry,Slight
+Bus,36-50,Male,70,Roundabout,Rain,Darkness,16:33,5,1,Frost,Fatal
+Motorcycle,51-65,Female,70,Roundabout,Snow,Daylight,17:57,5,0,Dry,Fatal
+Motorcycle,65+,Female,50,Single carriageway,Fine,Darkness,10:15,3,4,Dry,Fatal
+Motorcycle,65+,Female,50,Single carriageway,Fine,Darkness,14:51,5,7,Dry,Serious
+Truck,36-50,Male,50,Roundabout,Fine,Daylight,12:26,1,8,Dry,Slight
+Van,65+,Female,60,Roundabout,Rain,Darkness,10:23,1,3,Frost,Serious
+Van,65+,Female,70,Roundabout,Fog,Darkness,03:06,2,0,Snow,Serious
+Bus,65+,Female,70,Single carriageway,Fine,Daylight,15:08,4,1,Snow,Fatal
+Motorcycle,26-35,Male,50,Single carriageway,Snow,Daylight,22:21,1,6,Dry,Fatal
+Van,18-25,Female,50,Roundabout,Rain,Darkness,00:33,1,8,Frost,Fatal
+Truck,65+,Male,70,Roundabout,Rain,Daylight,03:24,5,5,Frost,Serious
+Van,26-35,Female,50,Dual carriageway,Fog,Darkness,04:08,4,8,Snow,Fatal
+Van,36-50,Male,30,Single carriageway,Fog,Darkness,21:08,2,8,Snow,Fatal
+Car,36-50,Female,60,Roundabout,Snow,Darkness,13:51,1,8,Dry,Slight
+Truck,26-35,Male,70,Single carriageway,Rain,Darkness,05:18,3,2,Dry,Fatal
+Bus,26-35,Male,40,Dual carriageway,Fine,Daylight,23:41,5,6,Wet,Fatal
+Bus,18-25,Female,50,Dual carriageway,Fog,Daylight,00:47,3,3,Frost,Slight
+Bus,65+,Male,70,Single carriageway,Fog,Darkness,05:43,1,2,Wet,Fatal
+Van,18-25,Female,20,Dual carriageway,Fog,Darkness,04:10,5,4,Dry,Serious
+Truck,26-35,Male,30,Dual carriageway,Fine,Darkness,15:50,5,8,Snow,Slight
+Bus,65+,Male,30,Roundabout,Fine,Daylight,13:34,5,6,Dry,Serious
+Motorcycle,26-35,Female,40,Dual carriageway,Fog,Daylight,19:33,4,8,Dry,Slight
+Bus,51-65,Male,70,Roundabout,Rain,Daylight,21:56,3,6,Dry,Serious
+Bus,65+,Female,20,Roundabout,Fog,Darkness,15:02,3,3,Snow,Fatal
+Car,18-25,Male,60,Roundabout,Fine,Daylight,06:42,2,6,Dry,Slight
+Van,51-65,Male,70,Roundabout,Rain,Daylight,14:45,3,0,Dry,Slight
+Car,26-35,Female,60,Single carriageway,Rain,Darkness,13:24,4,6,Frost,Serious
+Car,51-65,Male,60,Single carriageway,Fine,Daylight,22:54,1,5,Dry,Serious
+Bus,65+,Male,40,Dual carriageway,Snow,Darkness,21:01,4,2,Wet,Slight
+Truck,65+,Female,70,Single carriageway,Fog,Darkness,00:35,5,2,Dry,Slight
+Car,65+,Female,60,Roundabout,Fine,Darkness,06:47,3,3,Frost,Fatal
+Van,26-35,Male,30,Single carriageway,Fog,Daylight,03:11,5,0,Frost,Fatal
+Van,18-25,Female,70,Single carriageway,Fog,Daylight,06:46,5,7,Snow,Serious
+Motorcycle,26-35,Male,40,Roundabout,Fine,Daylight,10:31,4,5,Snow,Fatal
+Van,26-35,Female,40,Dual carriageway,Rain,Daylight,10:15,2,6,Snow,Serious
+Motorcycle,36-50,Female,50,Dual carriageway,Fog,Darkness,15:35,1,2,Dry,Serious
+Motorcycle,65+,Male,40,Roundabout,Fine,Daylight,00:54,5,0,Frost,Fatal
+Motorcycle,18-25,Female,60,Roundabout,Snow,Daylight,11:25,2,4,Wet,Serious
+Van,65+,Male,50,Dual carriageway,Fine,Daylight,19:43,2,8,Wet,Serious
+Motorcycle,26-35,Male,70,Roundabout,Snow,Darkness,01:14,4,3,Dry,Serious
+Bus,26-35,Male,70,Single carriageway,Fog,Darkness,15:58,4,0,Dry,Fatal
+Bus,18-25,Female,70,Dual carriageway,Rain,Darkness,20:24,3,1,Snow,Serious
+Motorcycle,65+,Female,40,Dual carriageway,Snow,Darkness,19:00,5,2,Frost,Slight
+Motorcycle,18-25,Female,30,Single carriageway,Rain,Daylight,11:38,1,3,Frost,Serious
+Car,51-65,Female,50,Single carriageway,Rain,Darkness,00:15,1,2,Wet,Slight
+Van,18-25,Male,20,Single carriageway,Fog,Daylight,16:25,5,0,Snow,Slight
+Motorcycle,51-65,Female,50,Single carriageway,Rain,Darkness,19:09,5,2,Snow,Slight
+Bus,51-65,Male,30,Dual carriageway,Snow,Daylight,03:01,2,8,Frost,Slight
+Van,18-25,Male,50,Roundabout,Fine,Daylight,02:30,2,8,Dry,Fatal
+Truck,65+,Female,40,Single carriageway,Snow,Daylight,15:50,4,5,Dry,Serious
+Motorcycle,36-50,Female,30,Single carriageway,Fog,Darkness,08:12,1,0,Dry,Fatal
+Car,51-65,Male,70,Dual carriageway,Snow,Darkness,03:09,4,4,Snow,Fatal
+Truck,65+,Female,60,Dual carriageway,Snow,Daylight,13:35,5,7,Wet,Serious
+Van,65+,Female,40,Dual carriageway,Fog,Darkness,23:08,1,3,Frost,Fatal
+Motorcycle,18-25,Male,60,Dual carriageway,Fog,Daylight,05:24,1,1,Wet,Serious
+Van,51-65,Male,20,Dual carriageway,Rain,Darkness,02:38,1,6,Frost,Fatal
+Van,36-50,Male,30,Roundabout,Snow,Darkness,00:12,5,4,Wet,Slight
+Van,65+,Male,60,Single carriageway,Fine,Darkness,07:41,1,2,Dry,Serious
+Truck,36-50,Female,50,Roundabout,Rain,Daylight,23:45,1,1,Snow,Fatal
+Van,65+,Female,40,Dual carriageway,Rain,Daylight,14:59,4,0,Snow,Slight
+Truck,65+,Male,60,Single carriageway,Fog,Darkness,03:51,5,4,Snow,Fatal
+Truck,51-65,Female,30,Dual carriageway,Snow,Darkness,18:55,1,7,Dry,Serious
+Car,51-65,Male,70,Roundabout,Rain,Darkness,13:22,5,8,Dry,Fatal
+Bus,26-35,Female,20,Dual carriageway,Fog,Daylight,17:59,2,7,Snow,Serious
+Motorcycle,65+,Female,30,Roundabout,Rain,Darkness,23:12,2,3,Snow,Slight
+Motorcycle,26-35,Male,60,Dual carriageway,Rain,Daylight,03:58,1,7,Dry,Fatal
+Car,51-65,Female,60,Dual carriageway,Snow,Darkness,15:11,5,4,Frost,Slight
+Van,26-35,Male,60,Dual carriageway,Snow,Daylight,16:22,4,2,Frost,Slight
+Van,51-65,Female,70,Single carriageway,Fine,Daylight,12:37,1,5,Snow,Fatal
+Bus,26-35,Female,30,Dual carriageway,Snow,Darkness,11:11,4,6,Wet,Serious
+Bus,36-50,Female,40,Dual carriageway,Rain,Daylight,18:43,2,1,Snow,Slight
+Van,51-65,Female,30,Single carriageway,Rain,Darkness,00:11,4,7,Wet,Fatal
+Van,65+,Female,50,Dual carriageway,Fog,Daylight,12:06,2,0,Wet,Serious
+Truck,18-25,Female,70,Dual carriageway,Fog,Darkness,11:35,5,4,Snow,Slight
+Truck,18-25,Female,70,Roundabout,Rain,Daylight,09:22,3,8,Frost,Fatal
+Truck,18-25,Female,60,Dual carriageway,Snow,Daylight,05:40,3,6,Frost,Slight
+Car,26-35,Female,30,Dual carriageway,Fog,Darkness,22:17,5,6,Snow,Serious
+Bus,65+,Female,50,Single carriageway,Rain,Daylight,04:46,2,4,Dry,Slight
+Motorcycle,51-65,Male,20,Single carriageway,Snow,Daylight,00:49,4,8,Dry,Slight
+Bus,65+,Male,20,Roundabout,Snow,Darkness,07:15,3,7,Wet,Slight
+Van,26-35,Male,20,Roundabout,Fog,Darkness,15:29,5,4,Frost,Slight
+Van,26-35,Female,70,Roundabout,Snow,Darkness,11:30,5,3,Dry,Serious
+Bus,36-50,Female,40,Single carriageway,Fog,Daylight,00:33,2,5,Snow,Serious
+Van,18-25,Female,50,Dual carriageway,Fine,Darkness,09:38,2,0,Snow,Slight
+Truck,65+,Female,50,Single carriageway,Rain,Darkness,12:14,3,1,Frost,Fatal
+Motorcycle,65+,Female,40,Roundabout,Fog,Darkness,06:54,1,2,Wet,Serious
+Car,51-65,Female,40,Roundabout,Snow,Daylight,10:01,2,0,Dry,Slight
+Car,36-50,Female,30,Roundabout,Snow,Daylight,07:05,2,0,Frost,Slight
+Bus,51-65,Female,50,Dual carriageway,Snow,Daylight,10:05,2,0,Snow,Serious
+Car,65+,Female,30,Single carriageway,Fog,Darkness,00:07,2,6,Frost,Slight
+Car,26-35,Female,70,Single carriageway,Rain,Darkness,12:43,3,5,Wet,Fatal
+Car,65+,Male,40,Dual carriageway,Fog,Daylight,11:56,1,3,Dry,Slight
+Truck,36-50,Male,30,Dual carriageway,Fine,Darkness,07:00,1,7,Wet,Serious
+Car,26-35,Male,50,Single carriageway,Fog,Daylight,01:22,2,8,Dry,Slight
+Truck,26-35,Female,60,Roundabout,Fog,Darkness,23:12,1,6,Snow,Fatal
+Motorcycle,36-50,Male,50,Roundabout,Snow,Darkness,17:44,4,3,Wet,Fatal
+Bus,36-50,Female,40,Roundabout,Rain,Daylight,16:09,4,4,Snow,Fatal
+Bus,51-65,Male,70,Roundabout,Snow,Daylight,00:39,3,3,Snow,Fatal
+Car,65+,Female,30,Roundabout,Snow,Daylight,19:18,3,6,Snow,Slight
+Car,65+,Male,20,Single carriageway,Rain,Daylight,06:06,4,3,Dry,Slight
+Van,51-65,Female,60,Roundabout,Fog,Daylight,11:14,5,1,Dry,Slight
+Truck,18-25,Female,70,Single carriageway,Fog,Darkness,11:50,1,4,Dry,Fatal
+Car,36-50,Male,30,Roundabout,Fine,Daylight,23:14,5,6,Wet,Slight
+Van,26-35,Male,60,Roundabout,Snow,Daylight,20:36,3,7,Frost,Slight
+Motorcycle,26-35,Female,60,Dual carriageway,Rain,Darkness,11:57,3,8,Snow,Serious
+Truck,51-65,Female,60,Single carriageway,Rain,Darkness,17:59,3,5,Frost,Serious
+Truck,18-25,Male,40,Roundabout,Fine,Daylight,09:00,3,3,Wet,Serious
+Car,36-50,Male,20,Single carriageway,Snow,Darkness,04:08,3,5,Wet,Slight
+Bus,36-50,Male,60,Dual carriageway,Rain,Daylight,23:20,4,2,Frost,Fatal
+Van,18-25,Female,20,Roundabout,Snow,Daylight,01:58,3,5,Frost,Serious
+Car,26-35,Male,70,Roundabout,Snow,Daylight,09:33,1,5,Wet,Serious
+Van,26-35,Male,20,Roundabout,Snow,Darkness,19:36,5,1,Wet,Serious
+Bus,51-65,Male,30,Dual carriageway,Fine,Darkness,18:47,1,8,Frost,Serious
+Car,51-65,Female,70,Single carriageway,Rain,Darkness,17:12,4,6,Wet,Fatal
+Van,65+,Male,30,Single carriageway,Fog,Darkness,10:43,5,1,Dry,Fatal
+Truck,51-65,Female,40,Single carriageway,Fog,Darkness,19:41,1,4,Wet,Serious
+Van,51-65,Male,50,Single carriageway,Rain,Daylight,21:23,2,1,Dry,Fatal
+Car,26-35,Male,40,Single carriageway,Fog,Daylight,09:28,4,0,Snow,Slight
+Van,26-35,Male,60,Roundabout,Fog,Darkness,19:46,2,0,Frost,Fatal
+Van,18-25,Female,30,Single carriageway,Fog,Daylight,22:39,3,0,Frost,Fatal
+Car,18-25,Female,70,Dual carriageway,Fog,Daylight,00:18,4,3,Frost,Fatal
+Car,36-50,Female,60,Roundabout,Fine,Daylight,06:32,4,8,Dry,Slight
+Motorcycle,65+,Female,40,Dual carriageway,Snow,Daylight,00:22,3,5,Snow,Slight
+Van,36-50,Male,70,Dual carriageway,Snow,Daylight,17:17,2,2,Snow,Serious
+Motorcycle,18-25,Female,60,Roundabout,Rain,Darkness,07:36,2,6,Snow,Fatal
+Bus,51-65,Male,30,Roundabout,Rain,Daylight,04:19,5,2,Frost,Slight
+Van,26-35,Female,20,Roundabout,Fine,Daylight,10:53,2,0,Snow,Serious
+Truck,36-50,Female,70,Roundabout,Fog,Daylight,06:06,2,2,Dry,Fatal
+Van,36-50,Male,60,Single carriageway,Rain,Daylight,11:05,4,2,Frost,Fatal
+Bus,26-35,Female,50,Dual carriageway,Rain,Daylight,06:14,1,6,Dry,Serious
+Truck,26-35,Male,30,Single carriageway,Rain,Darkness,19:31,3,7,Wet,Serious
+Truck,18-25,Female,70,Dual carriageway,Snow,Daylight,16:06,4,7,Dry,Slight
+Van,65+,Female,70,Single carriageway,Snow,Daylight,06:18,4,6,Snow,Serious
+Truck,26-35,Female,40,Roundabout,Fine,Daylight,14:53,4,1,Dry,Slight
+Van,65+,Male,50,Dual carriageway,Fog,Darkness,00:11,4,3,Frost,Slight
+Bus,36-50,Male,70,Roundabout,Fine,Daylight,03:45,4,5,Dry,Fatal
+Truck,65+,Male,50,Roundabout,Snow,Daylight,05:58,3,2,Wet,Slight
+Motorcycle,18-25,Female,40,Dual carriageway,Snow,Darkness,20:11,1,2,Wet,Slight
+Van,36-50,Male,50,Dual carriageway,Snow,Daylight,19:56,4,3,Wet,Fatal
+Truck,51-65,Female,50,Single carriageway,Fine,Daylight,17:17,5,8,Wet,Slight
+Motorcycle,26-35,Male,70,Dual carriageway,Fine,Daylight,01:42,5,4,Snow,Slight
+Car,18-25,Female,30,Single carriageway,Fog,Daylight,14:47,5,5,Dry,Slight
+Bus,36-50,Female,50,Single carriageway,Snow,Daylight,09:30,2,1,Snow,Serious
+Van,51-65,Male,70,Single carriageway,Fine,Daylight,18:46,5,1,Frost,Fatal
+Van,36-50,Female,60,Dual carriageway,Fog,Darkness,04:39,5,7,Frost,Serious
+Motorcycle,65+,Male,70,Dual carriageway,Rain,Daylight,03:01,4,1,Wet,Fatal
+Truck,51-65,Male,40,Dual carriageway,Rain,Daylight,20:12,3,4,Dry,Serious
+Bus,65+,Female,20,Single carriageway,Fog,Darkness,12:46,5,0,Wet,Slight
+Bus,36-50,Female,50,Single carriageway,Rain,Darkness,04:40,4,8,Snow,Serious
+Truck,18-25,Female,60,Roundabout,Fog,Daylight,06:36,3,5,Dry,Slight
+Bus,18-25,Female,50,Roundabout,Rain,Darkness,05:38,1,4,Snow,Fatal
+Car,36-50,Female,20,Dual carriageway,Rain,Darkness,14:53,3,3,Snow,Slight
+Car,36-50,Male,30,Single carriageway,Snow,Daylight,15:57,5,2,Wet,Serious
+Truck,65+,Female,40,Single carriageway,Fine,Daylight,06:46,1,7,Frost,Fatal
+Van,18-25,Male,40,Single carriageway,Fine,Darkness,14:56,1,1,Snow,Slight
+Van,36-50,Male,40,Single carriageway,Rain,Darkness,08:34,3,7,Dry,Serious
+Motorcycle,26-35,Female,20,Single carriageway,Fine,Daylight,17:22,5,5,Snow,Slight
+Bus,65+,Male,30,Single carriageway,Fog,Darkness,17:28,1,2,Dry,Serious
+Car,18-25,Female,20,Single carriageway,Snow,Darkness,05:45,5,7,Snow,Serious
+Bus,26-35,Male,50,Roundabout,Rain,Daylight,22:29,1,7,Snow,Fatal
+Truck,51-65,Male,30,Single carriageway,Fog,Darkness,12:11,3,5,Frost,Serious
+Car,18-25,Female,20,Dual carriageway,Snow,Darkness,05:18,3,2,Dry,Serious
+Car,36-50,Male,40,Roundabout,Snow,Darkness,18:26,2,3,Wet,Serious
+Truck,18-25,Female,30,Roundabout,Snow,Darkness,18:50,3,8,Wet,Slight
+Car,65+,Female,20,Roundabout,Snow,Darkness,17:06,4,2,Snow,Serious
+Car,65+,Male,70,Roundabout,Snow,Darkness,15:41,1,1,Wet,Slight
+Van,18-25,Male,70,Single carriageway,Snow,Darkness,12:39,5,7,Wet,Slight
+Bus,36-50,Female,50,Roundabout,Fog,Daylight,18:00,5,8,Frost,Slight
+Bus,18-25,Female,60,Single carriageway,Fine,Darkness,03:55,3,0,Wet,Serious
